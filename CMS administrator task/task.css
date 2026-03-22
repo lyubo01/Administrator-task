@@ -1,0 +1,195 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+    }
+
+    /* 🔴 NAVBAR */
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #e60000;
+      padding: 10px 20px;
+      margin:0;
+      position: sticky;
+      top:0;
+
+    }
+
+    .logo img {
+      height: 55px;
+      margin-left: 5rem;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      flex: 1;
+      justify-content: center;
+      align-items: center;
+    }
+
+  .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+}
+
+  .nav-links a:hover {
+  border-bottom: 2px solid white;
+}
+
+    .homeIcon {
+      width: 30px;
+    }
+
+    /* RIGHT SIDE */
+    .nav-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 8px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .join {
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+    }
+
+    .login {
+      background: linear-gradient(to right, #56ab2f, #a8e063);
+    }
+
+    .forgot {
+      margin-top: 5px;
+      margin-right:10px;
+      font-size: 12px;
+      color: white;
+      text-decoration: underline;
+    }
+
+    /* 📦 CARD GRID */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+      height: 400px;
+      object-fit: contain;
+      height: 100%;
+    }
+
+    .card-content {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .card .btn {
+      display: inline-block;
+      background: linear-gradient(to right, #56ab2f, #a8e063);
+    }
+
+    .hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  display: block;
+}
+
+.promo-tabs {
+  display: flex;
+  gap: 10px;
+  padding: 15px 20px;
+  padding-left: 300px; 
+  background: #f4f4f4;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background: #e0e0e0;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.tab.active {
+  background: #e60000;
+  color: white;
+}
+
+.tab:hover {
+  opacity: 0.9;
+}
+
+    /* 📱 RESPONSIVE */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+       .logo {
+    display: none; 
+  }
+
+  .promo-tabs{
+    display: none;;
+  }
+
+  .hamburger {
+    display: flex; 
+  }
+
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
